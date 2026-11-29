@@ -32,6 +32,8 @@ https://docs.google.com/document/d/11uI3z1I1pb7qrCMeuFNstcyKqdd4JMS54MTlAlPf5FM/
 
 ## Collaboration Welcome
 
+Interested in helping improve this project? Researchers, AI developers, healthcare professionals, students, and humanitarian organizations worldwide are welcome to participate. Please use the Issues tab to share suggestions, identify problems, propose improvements, or discuss possible collaboration. This is an experimental project, and critical feedback is especially welcome.
+
 I welcome suggestions, critical evaluation, and contributions from researchers and developers worldwide.
 
 Particularly relevant areas include:

@@ -26,6 +26,10 @@ https://tgideas.blogspot.com/2026/11/can-generative-ai-help-us-better.html
 **Experimental Master Prompt — Version 3.4:**  
 https://docs.google.com/document/d/11uI3z1I1pb7qrCMeuFNstcyKqdd4JMS54MTlAlPf5FM/edit
 
+**Read the Complete Master Prompt on GitHub:**
+
+[Master Prompt V3.4](Master-Prompt-V3.4.txt)
+
 ## Collaboration Welcome
 
 I welcome suggestions, critical evaluation, and contributions from researchers and developers worldwide.

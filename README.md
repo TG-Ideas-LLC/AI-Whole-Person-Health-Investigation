@@ -64,5 +64,9 @@ My goal is to help make useful whole-person health education and support freely 
 
 This project is for educational and research purposes only. AI-generated findings may be inaccurate or misleading and must not be treated as medical diagnoses or treatment recommendations. Do not independently change prescribed treatments or delay necessary healthcare based on AI-generated information.
 
+**Please read the [Full Disclaimer](DISCLAIMER.md) before using or adapting this project.**
+
 **Additional Disclaimers:**  
 https://sites.google.com/site/tgideas/ideas-for-products-or-services/disclaimer
+
+

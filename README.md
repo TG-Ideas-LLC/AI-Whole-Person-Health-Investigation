@@ -60,6 +60,16 @@ My recent articles and books explore practical ways people can use ChatGPT to be
 
 My goal is to help make useful whole-person health education and support freely accessible worldwide.
 
+## Project Status and Future Development
+
+This experimental Whole-Person Health Investigation Master Prompt has been released freely for anyone interested in exploring, testing, evaluating, modifying, or building upon it.
+
+I have completed my initial work and do not currently plan further development. Others are welcome to take the concept in whatever directions they find useful.
+
+I remain interested in exchanging ideas and may be available to contribute my experience or collaborate informally on this or related projects.
+
+This project has not been clinically validated and should not be used as a substitute for appropriate healthcare.
+
 ## Disclaimer
 
 This project is for educational and research purposes only. AI-generated findings may be inaccurate or misleading and must not be treated as medical diagnoses or treatment recommendations. Do not independently change prescribed treatments or delay necessary healthcare based on AI-generated information.
